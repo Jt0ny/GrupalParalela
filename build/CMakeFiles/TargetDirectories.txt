@@ -1,0 +1,3 @@
+C:/Users/jtony/OneDrive/Escritorio/JTONY/Universidad/Noveno/Paralela/Grupal/build/CMakeFiles/grupal.dir
+C:/Users/jtony/OneDrive/Escritorio/JTONY/Universidad/Noveno/Paralela/Grupal/build/CMakeFiles/edit_cache.dir
+C:/Users/jtony/OneDrive/Escritorio/JTONY/Universidad/Noveno/Paralela/Grupal/build/CMakeFiles/rebuild_cache.dir

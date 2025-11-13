@@ -1,0 +1,7 @@
+# ninja log v6
+87	396	7730443519721495	CMakeFiles/grupal.dir/Debug/filters_omp.cpp.obj	7bf6caf084565f09
+172	472	7730443520553161	CMakeFiles/grupal.dir/Debug/filters_serial.cpp.obj	81f8de4713a3c3cd
+46	588	7730443519310412	CMakeFiles/grupal.dir/Debug/filters_mpi.cpp.obj	3e6ec1083dcd2c76
+131	1014	7730443520154139	CMakeFiles/grupal.dir/Debug/filters_vector.cpp.obj	cc691009ab06f68c
+8	1825	7730443518942175	CMakeFiles/grupal.dir/Debug/main.cpp.obj	cdf9356cb4186092
+1466	2982	7729287802582740	Debug/grupal.exe	eacef7ae9531911a
